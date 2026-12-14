@@ -59,13 +59,13 @@ Personal-Portfolio/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/rajkushwahapvt-design/Personal-Portfolio.git
+git clone https://github.com/rajkushwahapvt-design/Raj-kushwaha-portfolio-website.git
 ```
 
 **2. Navigate to the project folder**
 
 ```bash
-cd Personal-Portfolio
+cd Raj-kushwaha-portfolio-website
 ```
 
 **3. Run the project**
