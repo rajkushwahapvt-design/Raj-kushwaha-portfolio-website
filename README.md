@@ -10,8 +10,8 @@ A modern, dark **Obsidian & Burnished Gold** developer portfolio built from scra
 
 - **Executive Dark Non-Blue Theme:** Matte Obsidian (`#09090b` / `#151519`), Burnished Gold (`#f59e0b`), and Emerald (`#10b981`) accents.
 - **Interactive Hero & Developer Terminal Card:** Dynamic role typewriter, live `profile.json` terminal preview, instant email copy with toast notification, and direct resume access.
-- **Flagship Project & Architecture Case-Study Modal:** Detailed spotlight for **AI Study Assistant (MERN + Google Gemini)** alongside **Fake Account Detection (ML)**, **Gym Management System**, and **NeetCode & DSA Vault** with interactive architecture breakdown modals.
-- **Interactive Skill Filters:** Filter technical skills across *Frontend*, *Backend & Security*, *Database & Core CS*, and *AI / ML & DevOps*.
+- **Flagship Project & Architecture Modal:** Spotlight for **AI Study Assistant (Full-Stack MERN & AI)** alongside **Fake Account Detection (ML)**, **Gym Management System**, and **NeetCode & DSA Vault** with interactive architecture breakdown modals.
+- **Interactive Skill Filters:** Filter genuine core skills across *Languages & Core CS*, *Full-Stack Web*, *Databases*, and *AI / ML & Tools*.
 - **Experience, Education & Competitive Programming:** CodeAlpha Python Developer Internship offer, Smart India Hackathon (SIH) 2026 (*Crisis Core – SurakshaSathi*), B.Tech CSE (AI & ML) (`7.94` CGPA), and `700+` LeetCode (`100-Day Badge`) + `700+` GeeksforGeeks problems solved.
 - **Scroll Progress, Scroll-Spy Navigation & Reveal Animations:** Built using `IntersectionObserver` with full mobile drawer responsiveness.
 

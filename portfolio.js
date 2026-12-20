@@ -26,10 +26,10 @@ if (menuBtn && navMenu) {
    2. TYPEWRITER ROLE CYCLE
 ========================= */
 const roles = [
-    "Full-Stack MERN Engineer",
-    "AI & ML Application Builder",
-    "700+ LeetCode Problem Solver",
-    "JWT & API Security Focused"
+    "Software Developer Engineer (SDE)",
+    "Full-Stack & AI Engineer",
+    "MERN Stack Developer",
+    "700+ LeetCode Problem Solver"
 ];
 const typedEl = document.getElementById("typedRole");
 let roleIdx = 0;
@@ -144,17 +144,16 @@ filterButtons.forEach((btn) => {
 ========================= */
 const PROJECT_DETAILS = {
     "ai-study": {
-        category: "MERN + GOOGLE GEMINI ARCHITECTURE",
-        title: "AI Study Assistant — System Breakdown",
+        category: "FULL-STACK MERN & AI ARCHITECTURE",
+        title: "AI Study Assistant — System Overview",
         summary:
-            "Designed as a secure, multi-page full-stack MERN platform replacing static JSON notes with live Google Gemini AI generation and MongoDB Atlas persistence.",
+            "Designed as a secure, multi-page full-stack MERN platform featuring AI-powered study tools and MongoDB Atlas persistence.",
         points: [
-            "Frontend: React 19 + React Router v6 multi-page workspaces with feature blocks, split-view AI tools, tabbed deep lessons, customizable 1–25 MCQ quizzes, and DOMPurify XSS sanitization.",
-            "Authentication: bcryptjs password hashing (cost 12), 15-minute HS256 JWT access tokens, rotating 7-day SHA-256 refresh tokens with reuse detection, and 5-attempt lockout.",
-            "API Defense: Helmet CSP, strict CORS allowlist, 3-tier rate limiting (auth, AI per-user, general API), recursive NoSQL operator stripping, and IDOR-scoped deletes.",
-            "AI Resilience: Exponential backoff retries, primary-to-fallback model switching, state-machine JSON repair for malformed LLM outputs, and 24-hour MongoDB TTL caching."
+            "Frontend: React multi-page workspace with feature cards, tabbed lessons, customizable quizzes, and saved study library.",
+            "Authentication: Password hashing, short-lived JWT access tokens, rotating refresh tokens, and protected user routes.",
+            "Backend & Database: Express REST API with Mongoose models, rate limiting, response caching, and Render deployment."
         ],
-        tags: ["React 19", "Express 5", "MongoDB Atlas", "JWT + bcrypt", "Gemini API", "Render"],
+        tags: ["React", "Node.js", "Express.js", "MongoDB", "JWT Auth", "Render"],
         liveUrl: "https://ai-study-assistant-23tf.onrender.com",
         repoUrl: "https://github.com/rajkushwahapvt-design/ai_study_assistant"
     },
