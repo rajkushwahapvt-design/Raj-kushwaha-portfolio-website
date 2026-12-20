@@ -1,100 +1,49 @@
-# 🌐 Personal Portfolio Website
+# 🌐 Raj Kushwaha — Developer Portfolio
 
-Welcome to my personal portfolio! This website showcases my technical skills, projects, educational background, achievements, and coding journey as a Computer Science student specializing in Artificial Intelligence and Machine Learning.
+A modern, dark **Obsidian & Burnished Gold** developer portfolio built from scratch with semantic **HTML5**, custom **CSS3**, and **Vanilla JavaScript**—designed for recruiters and engineering teams to explore my full-stack MERN projects, system architecture breakdowns, DSA milestones, and resume.
 
-I built this portfolio to establish my professional online presence and showcase my development journey.
+🔗 **Live Website:** [https://rajkushwahapvt-design.github.io/Raj-kushwaha-portfolio-website/](https://rajkushwahapvt-design.github.io/Raj-kushwaha-portfolio-website/)
 
-## 👨‍💻 About Me
+---
 
-Hi, I'm **Raj Kushwaha**, a B.Tech Computer Science and Engineering student specializing in AI & ML.
+## ✨ Key Highlights
 
-I'm an aspiring AI/ML Developer and Full-Stack Developer passionate about problem-solving, software development, and building practical technology solutions.
+- **Executive Dark Non-Blue Theme:** Matte Obsidian (`#09090b` / `#151519`), Burnished Gold (`#f59e0b`), and Emerald (`#10b981`) accents.
+- **Interactive Hero & Developer Terminal Card:** Dynamic role typewriter, live `profile.json` terminal preview, instant email copy with toast notification, and direct resume access.
+- **Flagship Project & Architecture Case-Study Modal:** Detailed spotlight for **AI Study Assistant (MERN + Google Gemini)** alongside **Fake Account Detection (ML)**, **Gym Management System**, and **NeetCode & DSA Vault** with interactive architecture breakdown modals.
+- **Interactive Skill Filters:** Filter technical skills across *Frontend*, *Backend & Security*, *Database & Core CS*, and *AI / ML & DevOps*.
+- **Experience, Education & Competitive Programming:** CodeAlpha Python Developer Internship offer, Smart India Hackathon (SIH) 2026 (*Crisis Core – SurakshaSathi*), B.Tech CSE (AI & ML) (`7.94` CGPA), and `700+` LeetCode (`100-Day Badge`) + `700+` GeeksforGeeks problems solved.
+- **Scroll Progress, Scroll-Spy Navigation & Reveal Animations:** Built using `IntersectionObserver` with full mobile drawer responsiveness.
 
-Currently, I'm focusing on:
-
-* Data Structures and Algorithms (DSA)
-* Artificial Intelligence & Machine Learning
-* Full-Stack Web Development
-* Problem Solving and Competitive Programming
-
-## ✨ Website Features
-
-* 🏠 **Home:** Introduction and professional overview.
-* 👤 **About Me:** Background, interests, and career goals.
-* 💻 **Skills:** Technical skills and technologies.
-* 🚀 **Projects:** Showcase of personal and academic projects.
-* 🎓 **Education:** Academic background.
-* 💼 **Experience:** Internships and professional experience.
-* 🏆 **Achievements:** Certifications and accomplishments.
-* 📊 **Coding Profiles:** Competitive programming achievements.
-* 📩 **Contact:** Ways to connect with me.
-
-## 🛠️ Tech Stack
-
-* HTML5
-* CSS3
-* JavaScript
-* Responsive Web Design
-* AOS (Animate On Scroll)
-* Boxicons
+---
 
 ## 📂 Project Structure
 
 ```text
-Personal-Portfolio/
-│
+Raj-kushwaha-portfolio-website/
 ├── index.html
-├── style.css
-├── script.js
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── resume.pdf
+├── portfolio.css
+├── portfolio.js
+├── Raj_Kushwaha_resume_updated.pdf
 └── README.md
 ```
 
-## 🚀 Getting Started
+---
 
-**1. Clone the repository**
+## 🚀 Run Locally
 
 ```bash
 git clone https://github.com/rajkushwahapvt-design/Raj-kushwaha-portfolio-website.git
-```
-
-**2. Navigate to the project folder**
-
-```bash
 cd Raj-kushwaha-portfolio-website
 ```
-
-**3. Run the project**
-
-Open `index.html` in your browser or use the VS Code Live Server extension.
-
-## 📈 Coding Profiles
-
-* **LeetCode:** Solving DSA problems and improving problem-solving skills.
-* **GeeksforGeeks:** Practicing Data Structures and Algorithms.
-
-## 🎯 Career Goals
-
-* Become a skilled Software Engineer / AI-ML Developer.
-* Strengthen problem-solving and algorithmic thinking.
-* Build impactful real-world projects.
-* Explore internship and global career opportunities.
-
-## 👨‍💻 Connect With Me
-
-* **GitHub:** [Raj Kushwaha](https://github.com/rajkushwahapvt-design)
-* **LinkedIn:** [Connect with me](https://www.linkedin.com/)
-* **LeetCode:** [My Profile](https://leetcode.com/u/Rajkushwaha2006/)
-* **GeeksforGeeks:** [My Profile](https://www.geeksforgeeks.org/user/rajkushwaha2006/)
-
-## ⭐ Show Your Support
-
-If you like my portfolio, consider giving this repository a ⭐!
+Open `index.html` in your browser or launch with VS Code Live Server.
 
 ---
 
-**Designed & Developed by Raj Kushwaha | 2026**
+## 👨‍💻 Connect With Me
+
+- **GitHub:** [rajkushwahapvt-design](https://github.com/rajkushwahapvt-design)
+- **LinkedIn:** [Raj Kushwaha](https://www.linkedin.com/in/raj-kushwaha-1021a1329/)
+- **LeetCode:** [Rajkushwaha2006](https://leetcode.com/u/Rajkushwaha2006/)
+- **GeeksforGeeks:** [rajkushwaha2006](https://www.geeksforgeeks.org/profile/rajkushwaha2006)
+- **Email:** rajkushwahapvt@gmail.com
